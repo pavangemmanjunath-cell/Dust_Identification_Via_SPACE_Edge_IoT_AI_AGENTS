@@ -7,6 +7,14 @@ authors:
     given-names: "Pavan"
     orcid: "https://orcid.org/0000-0002-2694-8807"
 version: "0.3.0"
+doi: "10.5281/zenodo.25784870"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25784870"
+    description: "Concept DOI: all versions, resolves to the latest"
+  - type: doi
+    value: "10.5281/zenodo.25784871"
+    description: "Version DOI: pre-release RELEASE_1 (2026-12-30)"
 repository-code: "https://github.com/pavangemmanjunath-cell/Dust_Identification_Via_SPACE_Edge_IoT_AI_AGENTS"
 license: Apache-2.0
 abstract: >-

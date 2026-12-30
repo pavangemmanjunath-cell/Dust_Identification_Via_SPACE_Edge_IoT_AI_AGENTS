@@ -7,6 +7,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [0.3.0] - Not yet released
 
+Pre-release `RELEASE_1` published on GitHub on 2026-12-30 and archived by Zenodo: version DOI [10.5281/zenodo.25784871](https://doi.org/10.5281/zenodo.25784871), concept DOI [10.5281/zenodo.25784870](https://doi.org/10.5281/zenodo.25784870). The final 0.3.0 release is still to come.
+
 ### Added
 - Project identity **DustOrbit AI: Dust Identification via Space, IoT and AI Agents: A Quantum-Optimized Satellite-to-Edge Framework for Construction Dust Monitoring**, with AI-generated and work-in-progress notices in the app, API (`/api/health`), README and DISCLAIMER.
 - Installable Python package `dustorbit` (`pyproject.toml`) with a `dustorbit` command: `serve`, `simulate`, `street`, `export`, `use-cases`, `config`.

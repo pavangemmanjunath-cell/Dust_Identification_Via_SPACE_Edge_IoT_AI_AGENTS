@@ -7,6 +7,7 @@ An open, AI-generated research framework that simulates how construction dust co
 [![CI](https://github.com/pavangemmanjunath-cell/Dust_Identification_Via_SPACE_Edge_IoT_AI_AGENTS/actions/workflows/ci.yml/badge.svg)](https://github.com/pavangemmanjunath-cell/Dust_Identification_Via_SPACE_Edge_IoT_AI_AGENTS/actions/workflows/ci.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25784870.svg)](https://doi.org/10.5281/zenodo.25784870)
 ![Status: research prototype](https://img.shields.io/badge/status-research%20prototype-orange)
 
 > [!IMPORTANT]
@@ -307,7 +308,16 @@ Associated publication information will be added when available. A plain-languag
 
 ## Software citation
 
-Cite this repository with the metadata in [CITATION.cff](CITATION.cff) or GitHub's **"Cite this repository"** button. A software DOI will be added only after an archived release exists.
+Cite this repository with the metadata in [CITATION.cff](CITATION.cff) or GitHub's **"Cite this repository"** button.
+
+- **DOI (all versions, always the latest):** [10.5281/zenodo.25784870](https://doi.org/10.5281/zenodo.25784870)
+- **DOI of pre-release `RELEASE_1` (2026-12-30):** [10.5281/zenodo.25784871](https://doi.org/10.5281/zenodo.25784871)
+
+```text
+Manjunath, P. (2026). DustOrbit AI: Dust Identification via Space, IoT and AI Agents:
+A Quantum-Optimized Satellite-to-Edge Framework for Construction Dust Monitoring
+[Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25784870
+```
 
 ## Research impact & adoption
 

@@ -33,9 +33,9 @@ export default function AboutPage() {
       </div>
       <div className="two">
         <section><h2>Cite this software</h2>
-          <p>Use the metadata in <code>CITATION.cff</code> (GitHub’s “Cite this repository” button reads it). A software DOI will be added only after a real archived release exists.</p>
+          <p>Use the metadata in <code>CITATION.cff</code> (GitHub’s “Cite this repository” button reads it). DOI (all versions): <a href="https://doi.org/10.5281/zenodo.25784870" target="_blank" rel="noreferrer">10.5281/zenodo.25784870</a>.</p>
           <pre className="code">{`Manjunath, P. (2026). ${NAME}: ${FULL_NAME}
-(Version ${VERSION}) [Computer software]. AI-generated research prototype.`}</pre>
+(Version ${VERSION}) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25784870`}</pre>
           <p>Author: Pavan Manjunath, ORCID <a href={ORCID} target="_blank" rel="noreferrer">0000-0002-2694-8807</a></p></section>
         <section><h2>Licences and data credits</h2>
           <ul><li>Code: Apache License 2.0. Text and figures: CC BY 4.0. Derived air data: ODbL 1.0. Climate normals: CC BY-SA 4.0.</li>
