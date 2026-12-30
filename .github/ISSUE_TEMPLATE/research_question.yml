@@ -1,0 +1,23 @@
+name: Research question
+description: Ask about methodology, data, results or reproduction
+labels: [research]
+body:
+  - type: textarea
+    id: question
+    attributes: { label: Research question }
+    validations: { required: true }
+  - type: dropdown
+    id: component
+    attributes:
+      label: Relevant component
+      options: [Site simulation, Street agents, Quantum planner (QAOA), Space layer / Satellite-as-a-Service, Edge IoT, Datasets, Experiments / results, Other]
+    validations: { required: true }
+  - type: textarea
+    id: hypothesis
+    attributes: { label: Hypothesis }
+  - type: textarea
+    id: reproduction
+    attributes: { label: Experiment or reproduction information, description: "Commands, seeds, versions, outputs. Do not share private or sensitive data." }
+  - type: textarea
+    id: references
+    attributes: { label: References }

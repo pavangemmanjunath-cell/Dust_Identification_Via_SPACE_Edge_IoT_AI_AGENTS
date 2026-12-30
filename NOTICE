@@ -1,0 +1,11 @@
+DustOrbit AI
+Dust Identification via Space, IoT and AI Agents: A Quantum-Optimized Satellite-to-Edge Framework for Construction Dust Monitoring
+Copyright 2026 Pavan Manjunath
+
+Code: Apache License 2.0 (see LICENSE). Anyone who shares this work or a version of it must keep this notice.
+Text and figures in docs/, research/, assets/ and README.md: Creative Commons Attribution 4.0 (CC BY 4.0).
+Tables in datasets/ derived from the CPCB archive (V. Matthew, "India CPCB Air Quality"): Open Database License 1.0.
+datasets/climate_normals.csv: CC BY-SA 4.0 (Wikipedia climate table; see datasets/README.md).
+
+Please credit: Pavan Manjunath, "DustOrbit AI", 2026.
+Parts of the code, simulation and text were generated with AI assistance. This is an ongoing research prototype.

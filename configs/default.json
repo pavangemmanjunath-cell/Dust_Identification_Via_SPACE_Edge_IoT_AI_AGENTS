@@ -1,0 +1,23 @@
+{
+  "_comment": "DustOrbit AI configuration. data_source: 'local' = offline (local tables + simulated satellite passes, no outbound calls); 'space' = also connect to the live Sentinel-2 catalogue. Override with env DUSTORBIT_CONFIG, DUSTORBIT_DATA_SOURCE, DUSTORBIT_DATA_DIR.",
+  "data_source": "space",
+  "local": {
+    "city": "Bengaluru",
+    "role": "Reference city for the bundled public air-quality tables",
+    "data_dir": "datasets",
+    "map_center": [
+      12.97,
+      77.6
+    ],
+    "map_zoom": 11
+  },
+  "space": {
+    "provider": "Earth Search (Element 84) STAC, Copernicus Sentinel-2 L2A",
+    "stac_url": "https://earth-search.aws.element84.com/v1/search",
+    "collection": "sentinel-2-l2a",
+    "max_cloud": 60,
+    "lookback_days": 60,
+    "series_days": 120,
+    "timeout_s": 20
+  }
+}

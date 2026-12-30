@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using these metadata."
+title: "DustOrbit AI: Dust Identification via Space, IoT and AI Agents: A Quantum-Optimized Satellite-to-Edge Framework for Construction Dust Monitoring"
+type: software
+authors:
+  - family-names: "Manjunath"
+    given-names: "Pavan"
+    orcid: "https://orcid.org/0000-0002-2694-8807"
+version: "0.3.0"
+repository-code: "https://github.com/pavangemmanjunath-cell/Dust_Identification_Via_SPACE_Edge_IoT_AI_AGENTS"
+license: Apache-2.0
+abstract: >-
+  DustOrbit AI is an AI-generated, work-in-progress open research framework that
+  simulates the identification and control of construction dust. It combines
+  Edge-IoT site sensors, street sensors, six rule-based negotiating agents, an
+  agent-composed QUBO solved by a constraint-preserving QAOA circuit simulated in
+  PennyLane with a classical guard, and a Satellite-as-a-Service space layer
+  (Sentinel-2 bare-soil index) with local (offline) and space (live) data sources.
+  It simulates building construction, building demolition and truck-mounted
+  borewell drilling on one plot, and a five-site street, using real public
+  background air-quality data from one reference city. Site dust, sensor signals
+  and agent decisions are simulated, not measured; no quantum advantage is claimed.
+keywords:
+  - construction dust
+  - dust allergy
+  - air quality
+  - PM10
+  - Edge IoT
+  - Edge AI
+  - Internet of Things
+  - agentic AI
+  - multi-agent systems
+  - quantum computing
+  - QAOA
+  - PennyLane
+  - Satellite-as-a-Service
+  - Earth observation
+  - Sentinel-2
+  - digital twin
+  - smart cities
+  - public health
+  - AI-generated

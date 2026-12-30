@@ -1,0 +1,37 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include personal data, credentials or confidential information. Report security problems privately (see SECURITY.md)."
+  - type: textarea
+    id: description
+    attributes: { label: Description, description: What happened? }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Version or commit, placeholder: "0.3.0 / abc1234" }
+    validations: { required: true }
+  - type: input
+    id: environment
+    attributes: { label: Operating system and environment, placeholder: "Windows 11, Python 3.12, Node 22, Chrome 130" }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: Steps to reproduce, placeholder: "1. ...\n2. ..." }
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes: { label: Expected behaviour }
+    validations: { required: true }
+  - type: textarea
+    id: actual
+    attributes: { label: Actual behaviour }
+    validations: { required: true }
+  - type: textarea
+    id: logs
+    attributes: { label: Logs, render: shell }
+  - type: textarea
+    id: context
+    attributes: { label: Additional context }

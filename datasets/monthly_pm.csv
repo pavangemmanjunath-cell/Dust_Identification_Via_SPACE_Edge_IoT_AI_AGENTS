@@ -1,0 +1,167 @@
+Station Name,month,pm10_median,pm10_p90,pm25_median,readings
+"BTM Layout, Bengaluru - CPCB",1,113.0,137.0,43.4,2036
+"BTM Layout, Bengaluru - CPCB",2,93.0,114.0,40.0,1882
+"BTM Layout, Bengaluru - CPCB",3,103.0,118.0,26.2,1977
+"BTM Layout, Bengaluru - CPCB",4,89.0,108.0,24.0,2097
+"BTM Layout, Bengaluru - CPCB",5,50.8,109.0,17.0,2050
+"BTM Layout, Bengaluru - CPCB",6,44.0,66.8,17.0,2127
+"BTM Layout, Bengaluru - CPCB",7,44.5,56.9,17.5,2326
+"BTM Layout, Bengaluru - CPCB",8,55.9,68.6,17.0,954
+"BTM Layout, Bengaluru - CPCB",9,51.7,58.3,16.0,1672
+"BTM Layout, Bengaluru - CPCB",10,53.0,67.7,20.4,2169
+"BTM Layout, Bengaluru - CPCB",11,72.2,104.3,32.4,2315
+"BTM Layout, Bengaluru - CPCB",12,86.1,113.9,48.7,1794
+"BWSSB Kadabesanahalli, Bengaluru - CPCB",1,159.0,268.0,62.5,1202
+"BWSSB Kadabesanahalli, Bengaluru - CPCB",2,151.0,274.0,53.0,1023
+"BWSSB Kadabesanahalli, Bengaluru - CPCB",3,124.0,274.6,53.5,1103
+"BWSSB Kadabesanahalli, Bengaluru - CPCB",4,40.0,75.0,12.0,1150
+"BWSSB Kadabesanahalli, Bengaluru - CPCB",5,37.3,107.0,30.7,608
+"BWSSB Kadabesanahalli, Bengaluru - CPCB",6,54.0,54.8,36.1,1084
+"BWSSB Kadabesanahalli, Bengaluru - CPCB",7,54.1,54.5,36.2,972
+"BWSSB Kadabesanahalli, Bengaluru - CPCB",10,59.4,89.0,35.8,661
+"BWSSB Kadabesanahalli, Bengaluru - CPCB",11,103.2,233.6,36.3,618
+"BWSSB Kadabesanahalli, Bengaluru - CPCB",12,141.9,231.2,60.2,1096
+"Bapuji Nagar, Bengaluru - KSPCB",1,114.0,163.0,38.0,2320
+"Bapuji Nagar, Bengaluru - KSPCB",2,110.0,160.9,33.0,2072
+"Bapuji Nagar, Bengaluru - KSPCB",3,105.0,151.0,35.0,2414
+"Bapuji Nagar, Bengaluru - KSPCB",4,94.0,135.0,31.0,2129
+"Bapuji Nagar, Bengaluru - KSPCB",5,52.0,86.0,19.0,1759
+"Bapuji Nagar, Bengaluru - KSPCB",6,46.0,77.0,18.0,2086
+"Bapuji Nagar, Bengaluru - KSPCB",7,45.0,63.0,16.0,2289
+"Bapuji Nagar, Bengaluru - KSPCB",8,45.0,62.0,16.0,2230
+"Bapuji Nagar, Bengaluru - KSPCB",9,51.0,74.0,18.0,2286
+"Bapuji Nagar, Bengaluru - KSPCB",10,69.0,122.9,23.0,2452
+"Bapuji Nagar, Bengaluru - KSPCB",11,63.0,110.0,23.0,1212
+"Bapuji Nagar, Bengaluru - KSPCB",12,73.5,105.5,29.5,356
+"City Railway Station, Bengaluru - KSPCB",1,91.0,100.4,,1980
+"City Railway Station, Bengaluru - KSPCB",2,98.3,108.2,,1766
+"City Railway Station, Bengaluru - KSPCB",3,99.6,112.0,,1834
+"City Railway Station, Bengaluru - KSPCB",4,103.0,116.0,,2242
+"City Railway Station, Bengaluru - KSPCB",5,98.7,116.0,,2185
+"City Railway Station, Bengaluru - KSPCB",6,95.9,113.0,,2176
+"City Railway Station, Bengaluru - KSPCB",7,98.0,115.8,,1843
+"City Railway Station, Bengaluru - KSPCB",8,92.1,101.9,,1074
+"City Railway Station, Bengaluru - KSPCB",9,91.5,105.9,,1430
+"City Railway Station, Bengaluru - KSPCB",10,92.9,102.3,,1153
+"City Railway Station, Bengaluru - KSPCB",11,100.1,109.5,,1540
+"City Railway Station, Bengaluru - KSPCB",12,88.7,102.8,,1246
+"Hebbal, Bengaluru - KSPCB",1,87.0,133.0,41.0,2376
+"Hebbal, Bengaluru - KSPCB",2,85.0,140.0,35.0,2126
+"Hebbal, Bengaluru - KSPCB",3,88.0,135.0,40.0,2377
+"Hebbal, Bengaluru - KSPCB",4,81.0,118.0,34.0,2327
+"Hebbal, Bengaluru - KSPCB",5,46.0,80.0,16.0,2256
+"Hebbal, Bengaluru - KSPCB",6,36.0,55.0,7.0,1946
+"Hebbal, Bengaluru - KSPCB",7,33.0,51.0,6.0,2286
+"Hebbal, Bengaluru - KSPCB",8,29.0,44.0,7.0,2187
+"Hebbal, Bengaluru - KSPCB",9,31.0,51.0,12.0,2334
+"Hebbal, Bengaluru - KSPCB",10,42.0,96.0,18.0,2369
+"Hebbal, Bengaluru - KSPCB",11,72.0,121.0,32.0,2207
+"Hebbal, Bengaluru - KSPCB",12,90.0,135.0,43.0,1739
+"Hombegowda Nagar, Bengaluru - KSPCB",1,62.0,102.0,30.0,2440
+"Hombegowda Nagar, Bengaluru - KSPCB",2,53.5,88.0,24.0,2148
+"Hombegowda Nagar, Bengaluru - KSPCB",3,69.0,125.0,36.0,2456
+"Hombegowda Nagar, Bengaluru - KSPCB",4,67.0,111.0,30.0,2338
+"Hombegowda Nagar, Bengaluru - KSPCB",5,41.0,78.0,14.0,2423
+"Hombegowda Nagar, Bengaluru - KSPCB",6,38.0,63.0,14.0,2193
+"Hombegowda Nagar, Bengaluru - KSPCB",7,33.0,67.0,13.0,2421
+"Hombegowda Nagar, Bengaluru - KSPCB",8,34.0,59.0,12.0,2154
+"Hombegowda Nagar, Bengaluru - KSPCB",9,41.0,68.0,12.0,2189
+"Hombegowda Nagar, Bengaluru - KSPCB",10,42.0,96.0,15.0,2181
+"Hombegowda Nagar, Bengaluru - KSPCB",11,76.0,122.0,28.0,2209
+"Hombegowda Nagar, Bengaluru - KSPCB",12,76.0,113.0,28.0,1480
+"Jayanagar 5th Block, Bengaluru - KSPCB",1,98.0,142.0,44.0,2428
+"Jayanagar 5th Block, Bengaluru - KSPCB",2,95.0,149.0,40.0,2185
+"Jayanagar 5th Block, Bengaluru - KSPCB",3,101.0,164.0,45.0,2442
+"Jayanagar 5th Block, Bengaluru - KSPCB",4,91.0,138.0,37.0,2347
+"Jayanagar 5th Block, Bengaluru - KSPCB",5,52.0,93.0,23.0,2420
+"Jayanagar 5th Block, Bengaluru - KSPCB",6,48.0,78.0,18.0,2045
+"Jayanagar 5th Block, Bengaluru - KSPCB",7,43.0,95.0,16.0,2387
+"Jayanagar 5th Block, Bengaluru - KSPCB",8,41.0,63.0,16.0,1940
+"Jayanagar 5th Block, Bengaluru - KSPCB",9,43.0,71.0,18.0,2048
+"Jayanagar 5th Block, Bengaluru - KSPCB",10,50.0,113.0,23.0,2053
+"Jayanagar 5th Block, Bengaluru - KSPCB",11,92.0,144.0,42.0,2131
+"Jayanagar 5th Block, Bengaluru - KSPCB",12,100.0,153.0,45.0,1831
+"Jigani, Bengaluru - KSPCB",1,73.0,103.0,29.0,2460
+"Jigani, Bengaluru - KSPCB",2,77.0,121.2,31.0,2064
+"Jigani, Bengaluru - KSPCB",3,74.5,134.0,30.0,2256
+"Jigani, Bengaluru - KSPCB",4,57.0,95.0,25.0,2164
+"Jigani, Bengaluru - KSPCB",5,49.6,82.4,25.8,2314
+"Jigani, Bengaluru - KSPCB",6,45.1,69.7,22.8,1803
+"Jigani, Bengaluru - KSPCB",7,45.6,60.4,21.4,2224
+"Jigani, Bengaluru - KSPCB",8,49.8,62.1,21.7,1721
+"Jigani, Bengaluru - KSPCB",9,48.6,60.4,19.6,1251
+"Jigani, Bengaluru - KSPCB",10,51.1,77.9,20.5,1151
+"Jigani, Bengaluru - KSPCB",11,76.9,98.9,25.3,1460
+"Jigani, Bengaluru - KSPCB",12,66.6,119.2,27.7,1255
+"Kasturi Nagar, Bengaluru - KSPCB",1,65.0,89.0,36.2,1852
+"Kasturi Nagar, Bengaluru - KSPCB",2,63.0,80.0,28.6,1897
+"Kasturi Nagar, Bengaluru - KSPCB",3,83.0,115.5,27.9,1636
+"Kasturi Nagar, Bengaluru - KSPCB",4,79.0,93.0,24.5,1820
+"Kasturi Nagar, Bengaluru - KSPCB",5,61.2,93.0,29.0,1629
+"Kasturi Nagar, Bengaluru - KSPCB",6,76.1,81.4,33.5,1296
+"Kasturi Nagar, Bengaluru - KSPCB",7,66.7,76.9,31.9,1476
+"Kasturi Nagar, Bengaluru - KSPCB",8,49.9,65.7,31.7,1447
+"Kasturi Nagar, Bengaluru - KSPCB",9,49.6,67.9,31.5,1216
+"Kasturi Nagar, Bengaluru - KSPCB",10,61.8,73.0,33.1,1634
+"Kasturi Nagar, Bengaluru - KSPCB",11,70.0,76.2,35.3,1218
+"Kasturi Nagar, Bengaluru - KSPCB",12,72.0,85.5,38.6,1204
+"Peenya, Bengaluru - CPCB",1,90.0,109.0,25.8,2311
+"Peenya, Bengaluru - CPCB",2,90.0,106.3,29.0,1691
+"Peenya, Bengaluru - CPCB",3,84.5,104.8,27.9,1945
+"Peenya, Bengaluru - CPCB",4,66.4,88.4,21.8,1430
+"Peenya, Bengaluru - CPCB",5,53.7,72.1,17.0,1778
+"Peenya, Bengaluru - CPCB",6,71.4,84.2,18.6,1328
+"Peenya, Bengaluru - CPCB",7,71.6,82.6,15.7,1015
+"Peenya, Bengaluru - CPCB",8,66.6,80.0,10.6,1135
+"Peenya, Bengaluru - CPCB",9,73.8,93.8,14.5,908
+"Peenya, Bengaluru - CPCB",10,77.2,95.7,16.0,812
+"Peenya, Bengaluru - CPCB",11,85.3,108.7,24.9,1306
+"Peenya, Bengaluru - CPCB",12,60.4,120.6,21.0,808
+"RVCE-Mailasandra, Bengaluru - KSPCB",1,90.6,152.0,39.1,1877
+"RVCE-Mailasandra, Bengaluru - KSPCB",2,117.0,180.9,34.0,1558
+"RVCE-Mailasandra, Bengaluru - KSPCB",3,95.1,202.5,33.8,860
+"RVCE-Mailasandra, Bengaluru - KSPCB",4,119.0,178.0,43.5,1495
+"RVCE-Mailasandra, Bengaluru - KSPCB",5,62.9,116.4,31.8,1340
+"RVCE-Mailasandra, Bengaluru - KSPCB",6,51.3,88.4,21.6,922
+"RVCE-Mailasandra, Bengaluru - KSPCB",7,72.0,92.2,32.4,549
+"RVCE-Mailasandra, Bengaluru - KSPCB",8,71.5,74.5,33.2,293
+"RVCE-Mailasandra, Bengaluru - KSPCB",9,72.1,76.0,33.1,929
+"RVCE-Mailasandra, Bengaluru - KSPCB",10,72.4,87.6,33.0,687
+"RVCE-Mailasandra, Bengaluru - KSPCB",11,88.9,142.1,29.5,1073
+"RVCE-Mailasandra, Bengaluru - KSPCB",12,98.2,175.6,33.6,815
+"Sanegurava Halli, Bengaluru - KSPCB",1,50.0,66.0,,2056
+"Sanegurava Halli, Bengaluru - KSPCB",2,39.2,57.0,,2078
+"Sanegurava Halli, Bengaluru - KSPCB",3,39.2,60.0,,1644
+"Sanegurava Halli, Bengaluru - KSPCB",4,39.0,51.0,,1837
+"Sanegurava Halli, Bengaluru - KSPCB",5,39.8,57.3,,1578
+"Sanegurava Halli, Bengaluru - KSPCB",6,50.8,58.5,,2172
+"Sanegurava Halli, Bengaluru - KSPCB",7,44.3,56.2,,2222
+"Sanegurava Halli, Bengaluru - KSPCB",8,39.7,56.9,,2085
+"Sanegurava Halli, Bengaluru - KSPCB",9,41.3,60.5,,1995
+"Sanegurava Halli, Bengaluru - KSPCB",10,50.0,57.5,,2120
+"Sanegurava Halli, Bengaluru - KSPCB",11,53.6,61.5,,2122
+"Sanegurava Halli, Bengaluru - KSPCB",12,55.2,61.1,,1824
+"Shivapura_Peenya, Bengaluru - KSPCB",1,96.8,139.0,27.3,2044
+"Shivapura_Peenya, Bengaluru - KSPCB",2,87.7,128.8,36.2,1145
+"Shivapura_Peenya, Bengaluru - KSPCB",3,71.0,106.0,24.9,957
+"Shivapura_Peenya, Bengaluru - KSPCB",4,48.9,85.7,22.0,705
+"Shivapura_Peenya, Bengaluru - KSPCB",5,58.4,80.9,18.0,875
+"Shivapura_Peenya, Bengaluru - KSPCB",6,65.2,84.8,31.8,1194
+"Shivapura_Peenya, Bengaluru - KSPCB",7,62.3,76.4,32.7,921
+"Shivapura_Peenya, Bengaluru - KSPCB",8,59.7,72.6,25.4,904
+"Shivapura_Peenya, Bengaluru - KSPCB",9,60.8,76.0,25.1,1088
+"Shivapura_Peenya, Bengaluru - KSPCB",10,65.0,87.6,40.6,984
+"Shivapura_Peenya, Bengaluru - KSPCB",11,92.9,129.1,51.8,911
+"Shivapura_Peenya, Bengaluru - KSPCB",12,100.7,144.7,52.8,1429
+"Silk Board, Bengaluru - KSPCB",1,107.0,147.7,37.0,2064
+"Silk Board, Bengaluru - KSPCB",2,113.0,163.6,35.0,2125
+"Silk Board, Bengaluru - KSPCB",3,127.0,195.0,41.0,2011
+"Silk Board, Bengaluru - KSPCB",4,118.0,184.0,39.0,2082
+"Silk Board, Bengaluru - KSPCB",5,146.0,233.0,30.0,1897
+"Silk Board, Bengaluru - KSPCB",6,155.0,250.4,26.0,1937
+"Silk Board, Bengaluru - KSPCB",7,122.0,178.0,21.0,2146
+"Silk Board, Bengaluru - KSPCB",8,132.0,186.0,21.0,1765
+"Silk Board, Bengaluru - KSPCB",9,145.0,217.0,28.0,2126
+"Silk Board, Bengaluru - KSPCB",10,113.0,212.0,24.0,1898
+"Silk Board, Bengaluru - KSPCB",11,119.0,190.0,40.0,1901
+"Silk Board, Bengaluru - KSPCB",12,108.0,162.0,40.0,1724

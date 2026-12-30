@@ -1,0 +1,23 @@
+{
+  "_comment": "Offline example: no outbound network calls. Run with: set DUSTORBIT_CONFIG=configs\\local-offline.json",
+  "data_source": "local",
+  "local": {
+    "city": "Bengaluru",
+    "role": "Reference city for the bundled public air-quality tables",
+    "data_dir": "datasets",
+    "map_center": [
+      12.97,
+      77.6
+    ],
+    "map_zoom": 11
+  },
+  "space": {
+    "provider": "Earth Search (Element 84) STAC, Copernicus Sentinel-2 L2A",
+    "stac_url": "https://earth-search.aws.element84.com/v1/search",
+    "collection": "sentinel-2-l2a",
+    "max_cloud": 60,
+    "lookback_days": 60,
+    "series_days": 120,
+    "timeout_s": 20
+  }
+}

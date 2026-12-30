@@ -1,0 +1,7 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+httpx>=0.27
+numpy>=2.0
+pennylane>=0.42
+rasterio>=1.4
+pytest>=8
