@@ -2,5 +2,5 @@
  "description":"Web front end of DustOrbit AI (Dust Identification via Space, IoT and AI Agents: A Quantum-Optimized Satellite-to-Edge Framework for Construction Dust Monitoring). AI-generated research prototype.",
  "license":"Apache-2.0",
  "scripts":{"dev":"vite","build":"vite build","build:demo":"vite build --mode demo"},
- "dependencies":{"leaflet":"1.9.4","react":"19.1.1","react-dom":"19.1.1","three":"0.180.0"},
+ "dependencies":{"leaflet":"1.9.4","react":"19.1.1","react-dom":"19.1.1","three":"0.188.0"},
  "devDependencies":{"@vitejs/plugin-react":"5.0.4","vite":"7.1.9"}}
