@@ -5,7 +5,7 @@ Two data sources, chosen in configs/*.json or at runtime through the API:
   space  as local, plus live Sentinel-2 scenes and bare-soil series from a public STAC catalogue
 
 Environment overrides: DUSTORBIT_CONFIG (path to a JSON file), DUSTORBIT_DATA_SOURCE (local|space),
-DUSTORBIT_DATA_DIR (folder holding another city's tables; see docs/ADAPT_TO_YOUR_CITY.md).
+DUSTORBIT_DATA_DIR (folder holding another city's tables; see datasets/README.md).
 """
 from __future__ import annotations
 import json, os, pathlib

@@ -57,7 +57,7 @@ The planner has no external inputs beyond the cost matrix. The API that exposes 
 
 ## Reproducibility
 
-`python research/run_experiments.py` regenerates the angles and all metrics with fixed seeds. See [docs/reproducibility.md](docs/reproducibility.md).
+`python research/run_experiments.py` regenerates the angles and all metrics with fixed seeds. See [Reproducing the research](README.md#reproducing-the-research) in the README.
 
 ## Version
 

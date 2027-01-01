@@ -22,3 +22,6 @@ datasets/generated/
 Thumbs.db
 .vscode/
 .idea/
+
+# Personal material: kept on the author's computer, never published.
+/docs/

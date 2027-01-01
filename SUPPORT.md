@@ -2,7 +2,7 @@
 
 ## Documentation
 
-Start with the [README](README.md) and the [docs/](docs/) folder (architecture, methodology, reproducibility, limitations, adapting to your city).
+Start with the [README](README.md) and [datasets/README.md](datasets/README.md).
 
 ## Questions
 

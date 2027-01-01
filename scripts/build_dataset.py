@@ -3,7 +3,7 @@
 Source: V. Matthew, "India CPCB Air Quality", ODbL 1.0, github.com/Vonter/india-cpcb-aqi
 Usage : python scripts/build_dataset.py cpcb-air-quality-2025.parquet cpcb-air-quality-2026.parquet
         python scripts/build_dataset.py --city Mysuru --out datasets_mysuru FILE [FILE ...]
-Needs: pip install pandas pyarrow   (see docs/ADAPT_TO_YOUR_CITY.md for other data sources)
+Needs: pip install pandas pyarrow
 """
 import argparse, pathlib
 import numpy as np, pandas as pd

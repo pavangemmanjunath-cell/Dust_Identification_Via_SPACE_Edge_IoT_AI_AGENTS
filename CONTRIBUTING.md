@@ -9,7 +9,7 @@ DustOrbit AI is an open, AI-generated research prototype and **ongoing work**. R
 - **Bug fixes** and **tests**
 - **Real measurements**: upwind and downwind PM10 at one building site with a certified monitor beside low-cost sensors
 - **Borewell dust**: the share of drilled rock that escapes as PM10 from truck-mounted rigs (no published value was found)
-- **New cities**: data folders following [docs/ADAPT_TO_YOUR_CITY.md](docs/ADAPT_TO_YOUR_CITY.md), including results that failed
+- **New cities**: data folders in the same table layout as [datasets/](datasets/README.md), including results that failed
 - **New use cases** via `register_use_case()` (road cutting, quarrying, stone cutting, ...)
 - **Satellite-as-a-Service**: validate `/api/satellite/series` on sites with known start dates; city-wide change detection
 - **Edge IoT**: device authentication, a database, real sensor drivers for `edge/edge_agent.py`
@@ -50,7 +50,7 @@ Add or update tests in `backend/tests/` for any behaviour change. All tests must
 
 ## Documentation
 
-New capabilities need documentation: README (if user-facing), the relevant `docs/` page, and `CHANGELOG.md` under *Unreleased*.
+New capabilities need documentation: README (if user-facing), the relevant folder README, and `CHANGELOG.md` under *Unreleased*.
 
 ## Research Contributions
 

@@ -82,7 +82,7 @@ Only contributions present in this repository are listed.
 | Penalty-based QUBO for constrained choices | Penalty weights must be tuned; infeasible samples | Dicke state + XY mixer keeps every sample feasible | No penalty weights; 100% feasible samples |
 | Satellite imagery used for land cover | Pixels (10 m) too coarse for one house's dust | Bare-soil index used only to confirm work stages | Honest role for space data; stated limits |
 
-No superiority over classical solvers is claimed: in this problem size a laptop finds the exact optimum instantly. See [docs/novelty.md](docs/novelty.md).
+No superiority over classical solvers is claimed: in this problem size a laptop finds the exact optimum instantly.
 
 ## System architecture
 
@@ -116,13 +116,9 @@ flowchart LR
   WEB[React + Three.js web app] --- API
 ```
 
-Component details, data flow and design decisions: [docs/architecture.md](docs/architecture.md).
-
 ## Methodology
 
 **Input** public background PM10, wind and rain days → **preprocessing** cleaning and monthly/hourly medians ([scripts/build_dataset.py](scripts/build_dataset.py)) → **model** emission factors × stage profile × weather, hourly plume above background → **control** mist pulses or water at the drill bit when dust exceeds 15 µg/m³ over background → **agents** compose one QUBO → **optimization** QAOA sampling + classical guard → **output** daily dust, water, plans, estimates → **evaluation** 200 held-out QUBOs and 60 simulated streets with bootstrap intervals.
-
-Full formulation, assumptions and threats to validity: [docs/methodology.md](docs/methodology.md).
 
 ## Repository structure
 
@@ -139,7 +135,6 @@ Full formulation, assumptions and threats to validity: [docs/methodology.md](doc
 ├── examples/                 quickstart.py, add_use_case.py
 ├── edge/                     Sample Edge-IoT device (synthetic readings)
 ├── scripts/                  export_datasets.py, build_dataset.py, make_demo_data.py
-├── docs/                     Architecture, methodology, use cases, reproducibility, limitations, ...
 ├── assets/screenshots/       Screenshots of the web app
 ├── start.bat                 Windows: starts backend + frontend and opens the browser
 ├── pyproject.toml            Package metadata and `dustorbit` command
@@ -236,8 +231,8 @@ Interactive documentation: http://localhost:8000/docs.
 
 ### Extending the framework
 
-- **New city:** [docs/ADAPT_TO_YOUR_CITY.md](docs/ADAPT_TO_YOUR_CITY.md)
-- **New use case:** [examples/add_use_case.py](examples/add_use_case.py) and [docs/architecture.md](docs/architecture.md#extension-points)
+- **New city:** point `DUSTORBIT_DATA_DIR` at a folder with the same table layout as [datasets/](datasets/README.md)
+- **New use case:** [examples/add_use_case.py](examples/add_use_case.py)
 - **Real device:** replace `read_sensors()` in [edge/edge_agent.py](edge/edge_agent.py)
 
 ## Dataset
@@ -259,7 +254,7 @@ Details: [datasets/README.md](datasets/README.md) and [DATA_CARD.md](DATA_CARD.m
 python research/run_experiments.py      # about 7 minutes on a laptop CPU
 ```
 
-This regenerates `research/results.json` (and the learnt circuit angles) with fixed seeds. Steps, expected values and sources of non-determinism: [docs/reproducibility.md](docs/reproducibility.md).
+This regenerates `research/results.json` (and the learnt circuit angles) with fixed seeds.
 
 ## Benchmarks
 
@@ -300,11 +295,9 @@ Scope: emission totals and mass balance, hourly profile, rain logic, downwind se
 - Live satellite calls are untested against sites with known start dates; 10 m pixels cannot see one house's dust.
 - `/api/readings` and `/api/config/data-source` have no authentication.
 
-Full list: [docs/limitations.md](docs/limitations.md).
-
 ## Research paper
 
-Associated publication information will be added when available. A plain-language article draft is in [docs/MEDIUM_ARTICLE.md](docs/MEDIUM_ARTICLE.md).
+Associated publication information will be added when available.
 
 ## Software citation
 
@@ -321,7 +314,7 @@ A Quantum-Optimized Satellite-to-Edge Framework for Construction Dust Monitoring
 
 ## Research impact & adoption
 
-No independently verified entries documented yet. Verified citations, forks, extensions and uses will be recorded with evidence in [docs/research-impact.md](docs/research-impact.md).
+No independently verified entries documented yet. Verified citations, forks, extensions and uses will be recorded here with evidence.
 
 ## Contributing
 
@@ -341,7 +334,7 @@ Do not report vulnerabilities in public issues. See [SECURITY.md](SECURITY.md).
 
 ## License
 
-Code: [Apache License 2.0](LICENSE). Text and figures in `docs/`, `research/` and this README: CC BY 4.0. Derived air data in `datasets/`: ODbL 1.0. Keep [NOTICE](NOTICE) with any copy.
+Code: [Apache License 2.0](LICENSE). Text and figures in `research/` and this README: CC BY 4.0. Derived air data in `datasets/`: ODbL 1.0. Keep [NOTICE](NOTICE) with any copy.
 
 ## Authors and contributors
 
